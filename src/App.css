@@ -1,0 +1,386 @@
+.carousel-item {
+
+ height:70vh;
+}
+.des-carousel{
+ height:40vh;  
+ padding-top: 20px;
+
+}
+.carousel-item video {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+.animation-card .card {
+  transition: all 0.5s ease;
+}
+
+.animation-card:hover .card {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+.animation-cards .card {
+  height: 300px;
+  transition: 0.3s ease;
+  background-color: black;
+}
+
+.animation-cards:hover .card {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+/* 
+@media (max-width: 576px) {
+  .animation-cards .card {
+    height: 200px;
+  }
+} */
+
+/* about */
+.about-hero{
+min-height:450px;
+background: linear-gradient(135deg,#0b4a5a,#0d2c3d);
+position:relative;
+display:flex;
+justify-content:center;   /* horizontal center */
+align-items:center;       /* vertical center */
+}
+
+.content-box{
+max-width:400px;
+}
+@media (max-width: 768px){
+.about-hero{
+min-height:300px;
+background: linear-gradient(135deg,#0b4a5a,#0d2c3d);
+position:relative;
+display:flex;
+justify-content:center;   /* horizontal center */
+align-items:center;       /* vertical center */
+}
+.Simple{
+  margin-top: 270px;
+}
+}
+.wave{
+position:absolute;
+bottom:0;
+left:0;
+width:100%;
+}
+.since-badge{
+  background-color: #1e4d4f;   
+  color: #ffc107;             
+ padding: 8px 8px;
+  border-radius: 30px;         
+  border: 1px solid #ffc107;   
+  font-weight: 600;
+  font-size: 14px;
+  display: inline-block;
+}
+ /* memories */
+.icon-box{
+  width:60px;
+  height:60px;
+  border-radius:18px;
+  background: linear-gradient(135deg,#2c6dd5,#f5b400);
+}
+
+.award-icon{
+  color:white;
+    font-size:28px;
+    
+}
+.badge-card{
+  position: absolute;
+  bottom: -10px;
+  left: -32px;
+  border-radius: 13px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+  width: 207px;
+}
+
+.plan-btn{
+  transition: 0.3s;
+}
+
+.plan-btn:hover{
+transform: scale(1.1);
+
+}
+
+/* services */
+.img-box{
+  border: 4px solid #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+  overflow: hidden;
+}
+
+.service-img{
+  width: 100%;
+  transition: transform 0.4s ease;
+}
+
+.service-img:hover{
+  transform: scale(1.1);
+}
+.custom-card {
+  box-shadow: 0 0 0 rgba(0,0,0,0);
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.custom-card:hover {
+ 
+  box-shadow: 0 8px 15px -5px rgba(0, 0, 0, 0.3);
+  transform: scale(1.03);
+}
+.Strengths-card{/* same height for all cards */
+display:flex;
+align-items:center;
+border-radius:8px;
+}
+/* all visa*/
+.process-wrapper{
+position: relative;
+}
+
+.process-wrapper::before{
+content: "";
+position: absolute;
+top: 40px;
+left: 15%;
+width: 70%;
+border-top: 2px dashed #9bbce6;
+z-index: 0;
+}
+
+.process-icon{
+width:80px;
+height:80px;
+background:#e8eef6;
+border-radius:20px;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:28px;
+margin:auto;
+color:#2a6fd6;
+position: relative;
+z-index: 1;
+}
+.process-icon:hover{
+width:80px;
+height:80px;
+background:#2a6fd6;
+border-radius:20px;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:28px;
+margin:auto;
+color:#e8eef6;
+position: relative;
+z-index: 1;
+}
+.visa-badge{
+  color: #f6b203;
+  background-color:#4f614a;
+  border: 0.5px solid #f6b203;
+}
+ /* toursit visa */
+ /* HERO */
+.visa-hero {
+  min-height: 45vh;
+  padding: 50px 0;
+}
+
+/* Badge */
+.visa-badge {
+  background: rgba(255, 193, 7, 0.2);
+  color: #ffc107;
+}
+
+/* Section */
+.visa-section {
+  background-color: #f5f7fa;
+}
+
+/* Button */
+.load-btn {
+  border-radius: 30px;
+  padding: 12px 35px;
+  font-weight: 600;
+}
+
+/* ================= MOBILE ONLY ================= */
+@media (max-width: 768px) {
+
+  /* Center text only on mobile */
+  .visa-hero .col-lg-12 {
+    text-align: center !important;
+  }
+
+  .visa-hero h1 {
+    font-size: 28px;
+  }
+
+  .visa-hero p {
+    font-size: 14px;
+  }
+
+  .visa-badge {
+    font-size: 12px;
+    padding: 5px 10px;
+  }
+
+  /* Button full width */
+  .load-btn {
+    width: 100%;
+  }
+}
+
+/* holiday */
+.accordion-button {
+  background: none;
+  font-weight: 500;
+  box-shadow: none;
+}
+
+.accordion-button:not(.collapsed) {
+  background: none;
+  color: #000;
+}
+
+.accordion-item {
+  border: none;
+  border-bottom: 1px solid #eee;
+}
+
+.accordion-body {
+  font-size: 14px;
+}
+
+.filter-option {
+  padding: 8px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.filter-option:hover {
+  background-color: #f1f5ff;
+}
+.badge {
+background-color: #e6f0ff;
+}
+.custom_holi {
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+.custom_holi img {
+  transition: transform 0.4s ease;
+}
+
+.custom_holi:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+}
+
+.custom_holi:hover img {
+  transform: scale(1.1);
+}
+ 
+.Holiday_input {
+
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  padding: 4px 5px;
+}
+
+.Holiday_input:hover {
+  border: 3px solid #04457f;
+  border-radius: 8px;
+}
+
+/* jounry */
+.journey-section {
+  min-height: 400px;
+  max-width: 1200px;   
+  padding-left: 75px;
+  color: white;
+background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+@media (max-width: 768px){
+  .journey-section {
+    
+  padding-left: 15px !important;
+  
+}
+}
+/* vedoio */
+.video-slide {
+  position: relative;
+  height: 60vh; /* full viewport height */
+  overflow: hidden;
+}
+
+.video-slide video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* cover the div completely */
+  z-index: 1;
+}
+
+.video-slide .overlay {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background-color: hsla(202, 54%, 37%, 0.386);/* semi-transparent dark overlay */
+  z-index: 2;
+}
+
+.video-slide .carousel-caption {
+  position: relative;
+  z-index: 3; /* text above overlay */
+  padding: 2rem;
+}
+
+@media (max-width: 768px){
+.overlaymobile {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    rgba(11, 74, 90, 0.7),
+    rgba(11, 74, 90, 0.3)
+  );
+}
+}
+/* reviwe card */
+.card {
+  border-radius: 12px;
+  border: 1px solid #ddd;
+}
+/* international */
+/* Desktop (same as your current design) */
+.custom-search {
+  width: 25%;
+  margin-left: 60px;
+}
+
+/* Mobile fix */
+@media (max-width: 767px) {
+  .custom-search {
+    width: 100%;
+    margin-left: 0;
+  }
+}
